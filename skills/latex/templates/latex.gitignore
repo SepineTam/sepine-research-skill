@@ -1,0 +1,37 @@
+# 编译过程中产生的中间文件
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.glg
+*.glo
+*.gls
+*.idx
+*.ilg
+*.ind
+*.log
+*.lof
+*.lot
+*.out
+*.run.xml
+*.synctex.gz
+*.synctex(busy)
+*.synctex.gz(busy)
+*.toc
+*.xdv
+
+# Beamer 的导航文件
+*.nav
+*.snm
+*.vrb
+
+# 根目录下编译生成的 pdf，想归档最终稿就删掉这行
+/*.pdf
+
+# latexmk 指定输出目录时的产物
+build/
+
+# latexindent 的临时文件
+__latexindent_temp.tex
