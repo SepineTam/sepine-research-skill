@@ -1,0 +1,67 @@
+% ============================================================
+% 论文导言区，main.tex 里用 \input{preamble} 引入
+% 这里只放配置，不要写 \documentclass 和 \begin{document}
+% ============================================================
+
+% 页面设置
+\usepackage[margin=1in]{geometry}
+\usepackage{setspace}
+% \doublespacing
+
+% 字体，中文宋体，英文 Times New Roman
+\usepackage[UTF8,heading=true]{ctex}
+\usepackage{fontspec}
+\setmainfont{Times New Roman}
+\setCJKmainfont{Songti SC}
+
+% 标题格式，一级三号黑体加粗居中，二级小三黑体左对齐，三级四号宋体左对齐
+\ctexset{
+    section = {
+        format = \centering\heiti\zihao{3}\bfseries,
+    },
+    subsection = {
+        format = \raggedright\heiti\zihao{-3},
+    },
+    subsubsection = {
+        format = \raggedright\songti\zihao{4},
+    },
+}
+
+% 正文四号字，默认两端对齐
+\AtBeginDocument{\zihao{4}}
+
+% 数学符号和环境
+\usepackage{amsmath,amssymb,amsthm,bm}
+% 理论部分需要定理环境时取消注释
+% \theoremstyle{plain}
+% \newtheorem{proposition}{Proposition}
+% \newtheorem{lemma}{Lemma}
+% \newtheorem{assumption}{Assumption}
+
+% 图片
+\usepackage{graphicx}
+\graphicspath{{figs/}}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage{float}
+\usepackage{placeins}
+
+% 表格
+\usepackage{booktabs}
+\usepackage{threeparttable}
+\usepackage{multirow}
+
+% 参考文献
+\usepackage{natbib}
+
+% 排版微调
+\usepackage{microtype}
+
+% 超链接和交叉引用，顺序不要改
+\usepackage[hidelinks]{hyperref}
+\usepackage{cleveref}
+
+% 常用记号
+\newcommand{\E}{\mathbb{E}}
+\newcommand{\Var}{\operatorname{Var}}
+\newcommand{\Cov}{\operatorname{Cov}}
